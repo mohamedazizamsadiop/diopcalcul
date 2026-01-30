@@ -1,0 +1,55 @@
+*{
+    background-color: antiquewhite;
+}
+header{
+    text-align: center;
+    margin-top: 20px;
+}
+.logo{
+    font-family: 'lucida sans' ,'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: xx-large;
+    font-weight: bold;
+    color: #145f6b;
+}
+#groupe1{
+    display: flex;
+    margin-left: 150px;
+}
+#groupe1{
+    margin-left: 20px;
+    font-size: large;
+}
+
+.container img{
+    width: 300px;
+}
+.container{
+    align-items: center;
+}
+
+.quantite{
+    width: 45px;
+    height: 35px;
+    text-align: center;
+    border: none;
+}
+.total{
+    width: 45px;
+    height: 35px;
+    border: none;
+    text-align: center;
+}
+.prixtotal{
+    width: 45px;
+    height: 35px;
+    border: none;
+    text-align: center;
+    margin-right: 80px;
+}
+.liked{
+    color: red;
+}
+.btn-outline-danger{
+    margin-left: 20px;
+    outline-style: hidden;
+}
